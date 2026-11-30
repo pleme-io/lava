@@ -1,8 +1,8 @@
 {
   "schema_version": 2,
-  "cargo_lock_sha256": "92980ff0d1cbf22889e9cb6dcaf4e9922e9149bd9ddaebd0f22f677a8378039c",
+  "cargo_lock_sha256": "31fab0c8898495de5c807baf1d8314527a8b9aad8815e96857d535a71ef01a1b",
   "manifest_sha256": {
-    "Cargo.toml": "52ab864daf9b5041c44a857c05f85560dbcf99fb72ec264bdaf09eba073bb675"
+    "Cargo.toml": "85e8ef2d06a79c12a67ddc2c1cfd9ebe880deeb97f9dfce2d1b6c407e04b3076"
   },
   "target_resolves": {
     "base": {
@@ -775,7 +775,7 @@
           },
           {
             "name": "lava_architectures",
-            "package_key": "lava-architectures-0.1.16",
+            "package_key": "lava-architectures-0.2.18",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -785,7 +785,7 @@
           },
           {
             "name": "lava_eval",
-            "package_key": "lava-eval-0.1.10",
+            "package_key": "lava-eval-0.2.11",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -795,7 +795,7 @@
           },
           {
             "name": "lava_schema",
-            "package_key": "lava-schema-0.1.7",
+            "package_key": "lava-schema-0.1.8",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -805,7 +805,7 @@
           },
           {
             "name": "lava_test",
-            "package_key": "lava-test-0.1.9",
+            "package_key": "lava-test-0.2.2",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -815,7 +815,7 @@
           },
           {
             "name": "magma_lava",
-            "package_key": "magma-lava-0.2.7",
+            "package_key": "magma-lava-0.3.0",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -871,7 +871,7 @@
           "default"
         ]
       },
-      "lava-arch-0.1.6": {
+      "lava-arch-0.2.6": {
         "runtime_dependencies": [
           {
             "name": "indexmap",
@@ -887,7 +887,7 @@
           },
           {
             "name": "lava_core",
-            "package_key": "lava-core-0.1.7",
+            "package_key": "lava-core-0.2.5",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -931,8 +931,18 @@
         "build_dependencies": [],
         "features": []
       },
-      "lava-architectures-0.1.16": {
+      "lava-architectures-0.2.18": {
         "runtime_dependencies": [
+          {
+            "name": "blake3",
+            "package_key": "blake3-1.8.6",
+            "kind": "normal",
+            "features": [],
+            "uses_default_features": true,
+            "optional": false,
+            "target": null,
+            "tree": "target"
+          },
           {
             "name": "indexmap",
             "package_key": "indexmap-2.14.0",
@@ -947,7 +957,7 @@
           },
           {
             "name": "lava_arch",
-            "package_key": "lava-arch-0.1.6",
+            "package_key": "lava-arch-0.2.6",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -957,7 +967,7 @@
           },
           {
             "name": "lava_contracts",
-            "package_key": "lava-contracts-0.1.5",
+            "package_key": "lava-contracts-0.2.2",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -967,7 +977,7 @@
           },
           {
             "name": "lava_core",
-            "package_key": "lava-core-0.1.7",
+            "package_key": "lava-core-0.2.5",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -977,7 +987,7 @@
           },
           {
             "name": "lava_eval",
-            "package_key": "lava-eval-0.1.10",
+            "package_key": "lava-eval-0.2.11",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -987,7 +997,7 @@
           },
           {
             "name": "lava_schema",
-            "package_key": "lava-schema-0.1.7",
+            "package_key": "lava-schema-0.1.8",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -1028,6 +1038,16 @@
             "tree": "target"
           },
           {
+            "name": "serde_norway",
+            "package_key": "serde_norway-0.9.42",
+            "kind": "normal",
+            "features": [],
+            "uses_default_features": true,
+            "optional": false,
+            "target": null,
+            "tree": "target"
+          },
+          {
             "name": "thiserror",
             "package_key": "thiserror-2.0.19",
             "kind": "normal",
@@ -1041,7 +1061,7 @@
         "build_dependencies": [],
         "features": []
       },
-      "lava-contracts-0.1.5": {
+      "lava-contracts-0.2.2": {
         "runtime_dependencies": [
           {
             "name": "indexmap",
@@ -1057,7 +1077,7 @@
           },
           {
             "name": "lava_core",
-            "package_key": "lava-core-0.1.7",
+            "package_key": "lava-core-0.2.5",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -1081,7 +1101,7 @@
         "build_dependencies": [],
         "features": []
       },
-      "lava-core-0.1.7": {
+      "lava-core-0.2.5": {
         "runtime_dependencies": [
           {
             "name": "indexmap",
@@ -1111,15 +1131,17 @@
             "name": "serde_json",
             "package_key": "serde_json-1.0.151",
             "kind": "normal",
-            "features": [],
+            "features": [
+              "preserve_order"
+            ],
             "uses_default_features": true,
             "optional": false,
             "target": null,
             "tree": "target"
           },
           {
-            "name": "serde_yaml",
-            "package_key": "serde_yaml-0.9.34+deprecated",
+            "name": "serde_norway",
+            "package_key": "serde_norway-0.9.42",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -1141,7 +1163,7 @@
         "build_dependencies": [],
         "features": []
       },
-      "lava-eval-0.1.10": {
+      "lava-eval-0.2.11": {
         "runtime_dependencies": [
           {
             "name": "indexmap",
@@ -1157,7 +1179,7 @@
           },
           {
             "name": "lava_arch",
-            "package_key": "lava-arch-0.1.6",
+            "package_key": "lava-arch-0.2.6",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -1167,7 +1189,7 @@
           },
           {
             "name": "lava_core",
-            "package_key": "lava-core-0.1.7",
+            "package_key": "lava-core-0.2.5",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -1177,7 +1199,7 @@
           },
           {
             "name": "lava_schema",
-            "package_key": "lava-schema-0.1.7",
+            "package_key": "lava-schema-0.1.8",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -1231,7 +1253,7 @@
         "build_dependencies": [],
         "features": []
       },
-      "lava-runtime-0.1.8": {
+      "lava-runtime-0.2.2": {
         "runtime_dependencies": [
           {
             "name": "indexmap",
@@ -1247,7 +1269,7 @@
           },
           {
             "name": "lava_core",
-            "package_key": "lava-core-0.1.7",
+            "package_key": "lava-core-0.2.5",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -1257,7 +1279,7 @@
           },
           {
             "name": "lava_eval",
-            "package_key": "lava-eval-0.1.10",
+            "package_key": "lava-eval-0.2.11",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -1267,7 +1289,7 @@
           },
           {
             "name": "lava_schema",
-            "package_key": "lava-schema-0.1.7",
+            "package_key": "lava-schema-0.1.8",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -1311,7 +1333,7 @@
         "build_dependencies": [],
         "features": []
       },
-      "lava-schema-0.1.7": {
+      "lava-schema-0.1.8": {
         "runtime_dependencies": [
           {
             "name": "indexmap",
@@ -1361,7 +1383,7 @@
         "build_dependencies": [],
         "features": []
       },
-      "lava-test-0.1.9": {
+      "lava-test-0.2.2": {
         "runtime_dependencies": [
           {
             "name": "indexmap",
@@ -1377,7 +1399,7 @@
           },
           {
             "name": "lava_core",
-            "package_key": "lava-core-0.1.7",
+            "package_key": "lava-core-0.2.5",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -1387,7 +1409,7 @@
           },
           {
             "name": "lava_eval",
-            "package_key": "lava-eval-0.1.10",
+            "package_key": "lava-eval-0.2.11",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -1535,7 +1557,7 @@
         "build_dependencies": [],
         "features": []
       },
-      "magma-lava-0.2.7": {
+      "magma-lava-0.3.0": {
         "runtime_dependencies": [
           {
             "name": "indexmap",
@@ -1551,7 +1573,7 @@
           },
           {
             "name": "lava_architectures",
-            "package_key": "lava-architectures-0.1.16",
+            "package_key": "lava-architectures-0.2.18",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -1561,7 +1583,7 @@
           },
           {
             "name": "lava_core",
-            "package_key": "lava-core-0.1.7",
+            "package_key": "lava-core-0.2.5",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -1571,7 +1593,7 @@
           },
           {
             "name": "lava_eval",
-            "package_key": "lava-eval-0.1.10",
+            "package_key": "lava-eval-0.2.11",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -1581,7 +1603,7 @@
           },
           {
             "name": "lava_runtime",
-            "package_key": "lava-runtime-0.1.8",
+            "package_key": "lava-runtime-0.2.2",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -1591,7 +1613,7 @@
           },
           {
             "name": "lava_schema",
-            "package_key": "lava-schema-0.1.7",
+            "package_key": "lava-schema-0.1.8",
             "kind": "normal",
             "features": [],
             "uses_default_features": true,
@@ -2199,6 +2221,16 @@
       "serde_json-1.0.151": {
         "runtime_dependencies": [
           {
+            "name": "indexmap",
+            "package_key": "indexmap-2.14.0",
+            "kind": "normal",
+            "features": [],
+            "uses_default_features": true,
+            "optional": true,
+            "target": null,
+            "tree": "target"
+          },
+          {
             "name": "itoa",
             "package_key": "itoa-1.0.18",
             "kind": "normal",
@@ -2242,8 +2274,66 @@
         "build_dependencies": [],
         "features": [
           "default",
+          "indexmap",
+          "preserve_order",
           "std"
         ]
+      },
+      "serde_norway-0.9.42": {
+        "runtime_dependencies": [
+          {
+            "name": "indexmap",
+            "package_key": "indexmap-2.14.0",
+            "kind": "normal",
+            "features": [],
+            "uses_default_features": true,
+            "optional": false,
+            "target": null,
+            "tree": "target"
+          },
+          {
+            "name": "itoa",
+            "package_key": "itoa-1.0.18",
+            "kind": "normal",
+            "features": [],
+            "uses_default_features": true,
+            "optional": false,
+            "target": null,
+            "tree": "target"
+          },
+          {
+            "name": "ryu",
+            "package_key": "ryu-1.0.23",
+            "kind": "normal",
+            "features": [],
+            "uses_default_features": true,
+            "optional": false,
+            "target": null,
+            "tree": "target"
+          },
+          {
+            "name": "serde",
+            "package_key": "serde-1.0.229",
+            "kind": "normal",
+            "features": [],
+            "uses_default_features": true,
+            "optional": false,
+            "target": null,
+            "tree": "target"
+          },
+          {
+            "name": "unsafe_libyaml_norway",
+            "package_key": "unsafe-libyaml-norway-0.2.15",
+            "kind": "normal",
+            "features": [],
+            "uses_default_features": true,
+            "optional": false,
+            "target": null,
+            "tree": "target"
+          }
+        ],
+        "build_dependencies": [],
+        "features": []
       },
       "serde_yaml-0.9.34+deprecated": {
         "runtime_dependencies": [
@@ -2570,6 +2660,11 @@
         "features": []
       },
       "unsafe-libyaml-0.2.11": {
+        "runtime_dependencies": [],
+        "build_dependencies": [],
+        "features": []
+      },
+      "unsafe-libyaml-norway-0.2.15": {
         "runtime_dependencies": [],
         "build_dependencies": [],
         "features": []
@@ -3257,28 +3352,38 @@
         }
       ]
     },
-    "lava-arch-0.1.6": {
+    "lava-arch-0.2.6": {
       "edition": "2024"
     },
-    "lava-architectures-0.1.16": {
+    "lava-architectures-0.2.18": {
+      "edition": "2024",
+      "binaries": [
+        {
+          "name": "lava-leaves",
+          "path": "src/bin/leaves.rs"
+        },
+        {
+          "name": "lava-render",
+          "path": "src/bin/render.rs"
+        }
+      ]
+    },
+    "lava-contracts-0.2.2": {
       "edition": "2024"
     },
-    "lava-contracts-0.1.5": {
+    "lava-core-0.2.5": {
       "edition": "2024"
     },
-    "lava-core-0.1.7": {
+    "lava-eval-0.2.11": {
       "edition": "2024"
     },
-    "lava-eval-0.1.10": {
+    "lava-runtime-0.2.2": {
       "edition": "2024"
     },
-    "lava-runtime-0.1.8": {
+    "lava-schema-0.1.8": {
       "edition": "2024"
     },
-    "lava-schema-0.1.7": {
-      "edition": "2024"
-    },
-    "lava-test-0.1.9": {
+    "lava-test-0.2.2": {
       "edition": "2024"
     },
     "lava-types-0.1.2": {
@@ -3291,7 +3396,7 @@
     "magma-config-0.1.20": {
       "edition": "2024"
     },
-    "magma-lava-0.2.7": {
+    "magma-lava-0.3.0": {
       "edition": "2024"
     },
     "magma-types-0.1.20": {
@@ -3361,6 +3466,9 @@
       "edition": "2021",
       "build_script": "build.rs"
     },
+    "serde_norway-0.9.42": {
+      "edition": "2021"
+    },
     "serde_yaml-0.9.34+deprecated": {
       "edition": "2021"
     },
@@ -3398,6 +3506,19 @@
       "edition": "2021"
     },
     "unsafe-libyaml-0.2.11": {
+      "edition": "2021",
+      "binaries": [
+        {
+          "name": "run-emitter-test-suite",
+          "path": "src/bin/run-emitter-test-suite.rs"
+        },
+        {
+          "name": "run-parser-test-suite",
+          "path": "src/bin/run-parser-test-suite.rs"
+        }
+      ]
+    },
+    "unsafe-libyaml-norway-0.2.15": {
       "edition": "2021",
       "binaries": [
         {

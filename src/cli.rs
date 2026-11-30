@@ -1932,23 +1932,9 @@ fn walk_refs(v: &lava_architectures::Value, out: &mut Vec<lava_architectures::Re
     use lava_architectures::Value;
     match v {
         Value::Ref(r) => out.push(r.clone()),
-        Value::Json(json) => walk_json(json, out),
-    }
-}
-
-fn walk_json(v: &serde_json::Value, out: &mut Vec<lava_architectures::ResourceRef>) {
-    match v {
-        serde_json::Value::Array(items) => {
-            for item in items {
-                walk_json(item, out);
-            }
-        }
-        serde_json::Value::Object(map) => {
-            for (_, val) in map {
-                walk_json(val, out);
-            }
-        }
-        _ => {}
+        Value::List(items) => items.iter().for_each(|item| walk_refs(item, out)),
+        Value::Map(map) => map.values().for_each(|val| walk_refs(val, out)),
+        Value::Null | Value::Bool(_) | Value::Int(_) | Value::Float(_) | Value::Str(_) => {}
     }
 }
 
@@ -2273,4 +2259,28 @@ fn count_resources(json: &serde_json::Value) -> usize {
         .filter_map(serde_json::Value::as_object)
         .map(serde_json::Map::len)
         .sum()
+}
+
+#[cfg(test)]
+mod ref_walk_tests {
+    use super::collect_refs;
+    use indexmap::IndexMap;
+    use lava_architectures::{ResourceRef, Value};
+
+    fn r(name: &str) -> ResourceRef {
+        ResourceRef {
+            type_id: "aws_vpc".into(),
+            name: name.into(),
+            attribute: "id".into(),
+        }
+    }
+
+    #[test]
+    fn refs_nested_in_lists_and_maps_are_collected() {
+        let mut inner = IndexMap::new();
+        inner.insert("vpc".to_string(), Value::Ref(r("b")));
+        inner.insert("name".to_string(), Value::Str("x".into()));
+        let v = Value::List(vec![Value::Ref(r("a")), Value::Map(inner), Value::Null]);
+        assert_eq!(collect_refs(&v), vec![r("a"), r("b")]);
+    }
 }
