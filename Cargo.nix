@@ -95,9 +95,9 @@ rec {
     crates = {
       "aho-corasick" = rec {
         crateName = "aho-corasick";
-        version = "1.1.4";
+        version = "1.1.5";
         edition = "2021";
-        sha256 = "00a32wb2h07im3skkikc495jvncf62jl6s96vwc7bhi70h9imlyx";
+        sha256 = "1fhjkp2nbs7gg4y1b68hpc8028rpax8aiscfh9b60q78m4pn90n9";
         libName = "aho_corasick";
         authors = [
           "Andrew Gallant <jamslam@gmail.com>"
@@ -120,9 +120,9 @@ rec {
       };
       "android_system_properties" = rec {
         crateName = "android_system_properties";
-        version = "0.1.5";
+        version = "0.1.6";
         edition = "2018";
-        sha256 = "04b3wrz12837j7mdczqd95b732gw5q7q66cv4yn4646lvccp57l1";
+        sha256 = "1g3z4ga15a9022vbgi31qqyb7pgk23saq7xfarn6yslpr54ic8mf";
         authors = [
           "Nicolas Silva <nical@fastmail.com>"
         ];
@@ -287,9 +287,9 @@ rec {
       };
       "blake3" = rec {
         crateName = "blake3";
-        version = "1.8.5";
+        version = "1.8.6";
         edition = "2024";
-        sha256 = "1khz6wq61fnr0gl1kmy4bxadc7gbcv4gbq05z4jdjhr8wqs3ra0a";
+        sha256 = "0xrap6fg0z1ip0v0xb2f906gjmh7662w7brvqvjfj8214nnppbkn";
         authors = [
           "Jack O'Connor <oconnor663@gmail.com>"
           "Samuel Neves"
@@ -354,12 +354,9 @@ rec {
       };
       "cc" = rec {
         crateName = "cc";
-        version = "1.4.0";
-        edition = "2018";
-        sha256 = "1fc26n76n7gr37m2q0xw5l8jpn4sd33hvyppmwhv6v4fcyxq3pas";
-        authors = [
-          "Alex Crichton <alex@alexcrichton.com>"
-        ];
+        version = "1.4.1";
+        edition = "2021";
+        sha256 = "0dniydgf5lv8dh4mr6n1gvas9albqmp0kyh557wkcij6jacw8rlh";
         dependencies = [
           {
             name = "find-msvc-tools";
@@ -371,7 +368,7 @@ rec {
           }
         ];
         features = {
-          "parallel" = [ "dep:libc" "dep:jobserver" ];
+          "parallel" = [ "dep:jobserver" "dep:libc" ];
         };
       };
       "cfg-if" = rec {
@@ -457,10 +454,10 @@ rec {
       };
       "clap" = rec {
         crateName = "clap";
-        version = "4.6.4";
+        version = "4.6.6";
         edition = "2024";
         crateBin = [];
-        sha256 = "1dz5brl39xchkml0khm348i87w89misprlinmnk77vwjawa0q7nr";
+        sha256 = "1jmx5z8d6jbvxdz6dybh599s4rd7ns6sl90p2rrdga09yh3pwg27";
         dependencies = [
           {
             name = "clap_builder";
@@ -499,9 +496,9 @@ rec {
       };
       "clap_builder" = rec {
         crateName = "clap_builder";
-        version = "4.6.2";
+        version = "4.6.6";
         edition = "2024";
-        sha256 = "12sl6fyj6w2djxj0lsc1lkj1h3wpx74fjhb37izvaf65vjpji5ph";
+        sha256 = "12cqg25zpjc3k82cpqa2v9h7s3vk1vydpgnwl8lfg6lfm2jzwj3v";
         dependencies = [
           {
             name = "anstream";
@@ -665,9 +662,9 @@ rec {
       };
       "find-msvc-tools" = rec {
         crateName = "find-msvc-tools";
-        version = "0.1.9";
-        edition = "2018";
-        sha256 = "10nmi0qdskq6l7zwxw5g56xny7hb624iki1c39d907qmfh3vrbjv";
+        version = "0.1.10";
+        edition = "2021";
+        sha256 = "1pp1612g5k6im9732g16j6a87czhb35xcyzlrpq2mkgdwrrkbdr6";
         libName = "find_msvc_tools";
 
       };
@@ -1158,7 +1155,7 @@ rec {
       };
       "lava" = rec {
         crateName = "lava";
-        version = "0.1.10";
+        version = "0.1.11";
         edition = "2024";
         crateBin = [
           {
@@ -1226,9 +1223,9 @@ rec {
       };
       "lava-arch" = rec {
         crateName = "lava-arch";
-        version = "0.1.6";
+        version = "0.2.6";
         edition = "2024";
-        sha256 = "1jhdn8k6gfnxsl2lbppqj79y5ba3bffvj9rgd034gq4j12m683by";
+        sha256 = "0vwxvdamh69487aj7ybilc537bin912fyg5whcqvl44rbwz4lbs9";
         libName = "lava_arch";
         authors = [
           "pleme-io"
@@ -1261,14 +1258,19 @@ rec {
       };
       "lava-architectures" = rec {
         crateName = "lava-architectures";
-        version = "0.1.16";
+        version = "0.2.18";
         edition = "2024";
-        sha256 = "12m7h7q10k51j83b5p83qmk4d2w4n85mzz2vm5lbkyjxg5nvcan3";
+        crateBin = [];
+        sha256 = "1lmx1p19fsrd2vry1f6bd95syswnh79c65nbc6hp7lwn1jhfvsrp";
         libName = "lava_architectures";
         authors = [
           "pleme-io"
         ];
         dependencies = [
+          {
+            name = "blake3";
+            packageId = "blake3";
+          }
           {
             name = "indexmap";
             packageId = "indexmap";
@@ -1308,6 +1310,10 @@ rec {
             packageId = "serde_json";
           }
           {
+            name = "serde_norway";
+            packageId = "serde_norway";
+          }
+          {
             name = "thiserror";
             packageId = "thiserror";
           }
@@ -1316,9 +1322,9 @@ rec {
       };
       "lava-contracts" = rec {
         crateName = "lava-contracts";
-        version = "0.1.5";
+        version = "0.2.2";
         edition = "2024";
-        sha256 = "13ymk22bgk45lklavz3477ndkgfpw6f4lkhl0564bc9y2gwvf74g";
+        sha256 = "129hz55584mvva5mgjw4k37vw3gkf55r9wasyvbblf4yq00j5iih";
         libName = "lava_contracts";
         authors = [
           "pleme-io"
@@ -1343,9 +1349,9 @@ rec {
       };
       "lava-core" = rec {
         crateName = "lava-core";
-        version = "0.1.7";
+        version = "0.2.5";
         edition = "2024";
-        sha256 = "1zrcbx8qhmvdlcqp3013a2lxp8mk1ql61ap9i94zf53nqbfm1fzz";
+        sha256 = "0lk789jyl8d44baljq5ml5hp4yvwb57mbgfbp83i3jyljj096rlx";
         libName = "lava_core";
         authors = [
           "pleme-io"
@@ -1364,10 +1370,11 @@ rec {
           {
             name = "serde_json";
             packageId = "serde_json";
+            features = [ "preserve_order" ];
           }
           {
-            name = "serde_yaml";
-            packageId = "serde_yaml";
+            name = "serde_norway";
+            packageId = "serde_norway";
           }
           {
             name = "thiserror";
@@ -1378,9 +1385,9 @@ rec {
       };
       "lava-eval" = rec {
         crateName = "lava-eval";
-        version = "0.1.10";
+        version = "0.2.11";
         edition = "2024";
-        sha256 = "05h3y87bl9mywxk4qfp89cpk89jw2zxzyad9z8m6097pydrscmk0";
+        sha256 = "0frnkq9p4awfakwrrxmmclg65v8lkxc1b3naxfgyq0qmnmrn5ggz";
         libName = "lava_eval";
         authors = [
           "pleme-io"
@@ -1425,9 +1432,9 @@ rec {
       };
       "lava-runtime" = rec {
         crateName = "lava-runtime";
-        version = "0.1.8";
+        version = "0.2.2";
         edition = "2024";
-        sha256 = "1rlz5w8zsi8pnjxcwmk32gavp9spyr7gi83jdhdf1xsmfsd3yy1h";
+        sha256 = "02dx7kk96cmp6p12h1hv73sspw8b430zlnzzfkx82z3p7cixd3dj";
         libName = "lava_runtime";
         authors = [
           "pleme-io"
@@ -1468,9 +1475,9 @@ rec {
       };
       "lava-schema" = rec {
         crateName = "lava-schema";
-        version = "0.1.7";
+        version = "0.1.8";
         edition = "2024";
-        sha256 = "15nzi1liva2cg5ds8nix0zhypsf94vihgvajm3r5i6snhv0ncfnq";
+        sha256 = "0hyw01m40xa7x37bi3n4dk0hyhaywcqwvdnvigsqqq7gcpvlzach";
         libName = "lava_schema";
         authors = [
           "pleme-io"
@@ -1499,9 +1506,9 @@ rec {
       };
       "lava-test" = rec {
         crateName = "lava-test";
-        version = "0.1.9";
+        version = "0.2.2";
         edition = "2024";
-        sha256 = "0n55b99bg1jq0qgfs4s8zspqv7m5zvw9f874j4sqdiskvjn5wj2z";
+        sha256 = "0c57pag5yzla277zidbdphyg93nchyrwxxghgq1w3axhdxr5vwss";
         libName = "lava_test";
         authors = [
           "pleme-io"
@@ -1634,9 +1641,9 @@ rec {
       };
       "magma-lava" = rec {
         crateName = "magma-lava";
-        version = "0.2.7";
+        version = "0.3.0";
         edition = "2024";
-        sha256 = "1s6jd6fdhdq39avydw27snkhvavmdzy9n49hp57lx16q4q1pccv7";
+        sha256 = "0nqrl97wxmgli3vzrqnab5d46m64rcvpf25q7ii1df81kv1cnvm0";
         libName = "magma_lava";
         authors = [
           "pleme-io"
@@ -1924,9 +1931,9 @@ rec {
       };
       "regex-automata" = rec {
         crateName = "regex-automata";
-        version = "0.4.16";
+        version = "0.4.18";
         edition = "2021";
-        sha256 = "1b8ihxq99g3hr8mr37bvhib4bfn8rlmpmp0wjg2q1j50plvdpkwg";
+        sha256 = "1cml0rm0ssqfkibh9nh3gy4b6hbsbicj1rihpwf2a4v4nawm71dd";
         libName = "regex_automata";
         authors = [
           "The Rust Project Developers"
@@ -2249,6 +2256,11 @@ rec {
         ];
         dependencies = [
           {
+            name = "indexmap";
+            packageId = "indexmap";
+            optional = true;
+          }
+          {
             name = "itoa";
             packageId = "itoa";
           }
@@ -2287,7 +2299,40 @@ rec {
           "preserve_order" = [ "indexmap" "std" ];
           "std" = [ "memchr/std" "serde_core/std" ];
         };
-        resolvedDefaultFeatures = [ "default" "std" ];
+        resolvedDefaultFeatures = [ "default" "indexmap" "preserve_order" "std" ];
+      };
+      "serde_norway" = rec {
+        crateName = "serde_norway";
+        version = "0.9.42";
+        edition = "2021";
+        sha256 = "130nx1r3nwydglq1yrrcydavd6w5zj219zsimc7m1zdmi6ag4274";
+        authors = [
+          "Christina Sørensen <christina@cafkafk.com>"
+          "David Tolnay <dtolnay@gmail.com>"
+        ];
+        dependencies = [
+          {
+            name = "indexmap";
+            packageId = "indexmap";
+          }
+          {
+            name = "itoa";
+            packageId = "itoa";
+          }
+          {
+            name = "ryu";
+            packageId = "ryu";
+          }
+          {
+            name = "serde";
+            packageId = "serde";
+          }
+          {
+            name = "unsafe-libyaml-norway";
+            packageId = "unsafe-libyaml-norway";
+          }
+        ];
+
       };
       "serde_yaml" = rec {
         crateName = "serde_yaml";
@@ -2585,6 +2630,19 @@ rec {
         sha256 = "0qdq69ffl3v5pzx9kzxbghzn0fzn266i1xn70y88maybz9csqfk7";
         libName = "unsafe_libyaml";
         authors = [
+          "David Tolnay <dtolnay@gmail.com>"
+        ];
+
+      };
+      "unsafe-libyaml-norway" = rec {
+        crateName = "unsafe-libyaml-norway";
+        version = "0.2.15";
+        edition = "2021";
+        crateBin = [];
+        sha256 = "0111lbq845fwqv8cn89m02v7bjd2lq2jvd814dziqlijpxcvv6mk";
+        libName = "unsafe_libyaml_norway";
+        authors = [
+          "Christina Sørensen <christina@cafkafk.com>"
           "David Tolnay <dtolnay@gmail.com>"
         ];
 
